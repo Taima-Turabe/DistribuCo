@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXMasonryPane?>
+<?import javafx.scene.chart.BarChart?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.RadialGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1200.0" styleClass="pack2" stylesheets="@Taima.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.home">
+   <children>
+      <AnchorPane layoutX="14.0" layoutY="15.0" prefHeight="680.0" prefWidth="258.0" styleClass="pack1" stylesheets="@ayham.css" AnchorPane.bottomAnchor="25.0" AnchorPane.leftAnchor="15.0" AnchorPane.topAnchor="15.0">
+         <children>
+           
+            <JFXButton buttonType="RAISED" layoutX="14.0" layoutY="150.0" onAction="#home" prefHeight="41.0" prefWidth="230.0" styleClass="buttonhome" stylesheets="@ayham.css" text="Home" textFill="#4a554a">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="200.0" onAction="#emloyee" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Employee" textFill="WHITE" AnchorPane.topAnchor="200.0">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="250.0" onAction="#prodect" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Prodect" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="400.0" onAction="#cars" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Cars" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <ImageView fitHeight="18.0" fitWidth="24.0" layoutX="85.0" layoutY="162.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/home-icon-white-11.jpg" />
+               </image>
+            </ImageView>
+            <Line endX="113.39999389648438" layoutX="129.0" layoutY="124.0" startX="-111.40000915527344" stroke="#4a554a" strokeWidth="2.0" />
+            <ImageView fitHeight="110.0" fitWidth="200.0" layoutX="28.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-01%20213805.png" />
+               </image>
+            </ImageView>
+            <JFXButton layoutX="15.0" layoutY="550.0" onAction="#logout" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Log Out" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="450.0" onAction="#shak" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Shak" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="300.0" onAction="#paymnt" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Payments" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="350.0" onAction="#order" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Orders" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="15.0" layoutY="500.0" onAction="#custamers" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Custamer" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+         </children>
+      </AnchorPane>
+      <BarChart fx:id="chat" barGap="8.0" layoutX="309.0" layoutY="322.0" prefHeight="366.0" prefWidth="433.0" styleClass="barchar" stylesheets="@Taima.css">
+         <xAxis>
+            <CategoryAxis side="BOTTOM" stylesheets="@Taima.css" />
+         </xAxis>
+         <yAxis>
+            <NumberAxis side="LEFT" styleClass="barchar" stylesheets="@Taima.css" />
+         </yAxis>
+      </BarChart>
+      <PieChart fx:id="pp" layoutX="782.0" layoutY="336.0" prefHeight="330.0" prefWidth="381.0" />
+      <Label fx:id="name" layoutX="320.0" layoutY="43.0" prefHeight="54.0" prefWidth="338.0" text="Hello, Taima !" textFill="#4a554a">
+         <font>
+            <Font name="Georgia Bold" size="27.0" />
+         </font>
+      </Label>
+      <Pane layoutX="329.0" layoutY="127.0" prefHeight="110.0" prefWidth="189.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="27.0" layoutY="17.0" prefHeight="25.0" prefWidth="85.0" text="Orders" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="order" layoutX="27.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+            <ImageView fitHeight="80.0" fitWidth="65.0" layoutX="112.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-10%20150500.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <Pane layoutX="538.0" layoutY="127.0" prefHeight="110.0" prefWidth="189.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="26.0" layoutY="14.0" prefHeight="25.0" prefWidth="101.0" text="Customer" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="custamer" layoutX="26.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+            <ImageView fitHeight="48.0" fitWidth="69.0" layoutX="114.0" layoutY="28.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-10%20144256.png" />
+               </image>
+            </ImageView>
+            <Circle fill="#ffffff00" layoutX="146.0" layoutY="52.0" radius="24.0" stroke="#bdd4bd" strokeType="INSIDE" strokeWidth="2.0" />
+         </children>
+      </Pane>
+      <Pane layoutX="751.0" layoutY="127.0" prefHeight="110.0" prefWidth="189.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="27.0" layoutY="14.0" prefHeight="25.0" prefWidth="110.0" text="Earnings" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="profet" layoutX="27.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+            <ImageView fx:id="profett" fitHeight="56.0" fitWidth="74.0" layoutX="102.0" layoutY="28.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-10%20151025.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <JFXMasonryPane layoutX="887.0" layoutY="381.0" />
+      <Pane layoutX="959.0" layoutY="127.0" prefHeight="110.0" prefWidth="189.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="24.0" layoutY="14.0" prefHeight="25.0" prefWidth="128.0" text="Shakat" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="shakat" layoutX="24.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+         </children>
+      </Pane>
+      <Label layoutX="808.0" layoutY="346.0" prefHeight="27.0" prefWidth="74.0" text="Ordres" textFill="#4a554a">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+      <Label layoutX="329.0" layoutY="294.0" prefHeight="27.0" prefWidth="74.0" text="Earings" textFill="#4a554a">
+         <font>
+            <Font name="Arial Bold" size="20.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

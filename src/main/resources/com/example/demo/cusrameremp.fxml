@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1200.0" styleClass="pack2" stylesheets="@Taima.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.custamer">
+   <children>
+      <JFXButton layoutX="681.0" layoutY="631.0" onAction="#delete" prefHeight="40.0" prefWidth="135.0" styleClass="button2" stylesheets="@ayham.css" text="Delete Custamer" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="418.0" layoutY="631.0" onAction="#add" prefHeight="40.0" prefWidth="135.0" styleClass="button2" stylesheets="@ayham.css" text="Add Custamer" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="938.0" layoutY="631.0" onAction="#edit" prefHeight="40.0" prefWidth="135.0" styleClass="button2" stylesheets="@ayham.css" text="Edit Custamer" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXButton>
+      <Label layoutX="387.0" layoutY="90.0" prefHeight="26.0" prefWidth="62.0" stylesheets="@ayham.css" text="Search :">
+         <font>
+            <Font name="System Bold" size="16.0" />
+         </font>
+      </Label>
+      <Line endX="747.7999267578125" layoutX="409.0" layoutY="192.0" startX="-93.5999755859375" stroke="#4a554a" />
+      <Label alignment="CENTER" layoutX="599.0" layoutY="40.0" prefHeight="40.0" prefWidth="227.0" text="Custamer" textFill="#4a554a">
+         <font>
+            <Font name="Georgia Bold Italic" size="28.0" />
+         </font>
+      </Label>
+      <HBox fx:id="box" layoutX="513.0" layoutY="92.0" prefHeight="40.0" prefWidth="499.0" />
+      <HBox fx:id="boxp" layoutX="513.0" layoutY="136.0" prefHeight="40.0" prefWidth="499.0" />
+      <JFXButton fx:id="sea" layoutX="356.0" layoutY="144.0" onAction="#filterAction" prefHeight="33.0" prefWidth="102.0" styleClass="button2" stylesheets="@ayham.css" text="Search Fielter " textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="1013.0" layoutY="147.0" onAction="#clearFilter" prefHeight="33.0" prefWidth="102.0" styleClass="button2" stylesheets="@ayham.css" text="clear Filter" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </JFXButton>
+      <JFXButton layoutX="1014.0" layoutY="100.0" onAction="#searchFilter" prefHeight="33.0" prefWidth="102.0" styleClass="button2" stylesheets="@ayham.css" text="Search" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="12.0" />
+         </font>
+      </JFXButton>
+      <TableView fx:id="tabel" editable="true" layoutX="314.0" layoutY="216.0" prefHeight="388.0" prefWidth="844.0" tableMenuButtonVisible="true">
+         <columns>
+            <TableColumn fx:id="delet" prefWidth="24.800048828125">
+               <graphic>
+                  <ImageView fitHeight="22.0" fitWidth="27.0" pickOnBounds="true" preserveRatio="true">
+                     <image>
+                        <Image url="@../../../login.image/delete-vector-icon.png" />
+                     </image>
+                  </ImageView>
+               </graphic>
+            </TableColumn>
+            <TableColumn fx:id="id" prefWidth="95.199951171875" text="ID" />
+            <TableColumn fx:id="name" prefWidth="119.20001220703125" text="Name" />
+            <TableColumn fx:id="phonenum" prefWidth="144.79998779296875" text="Phone Number" />
+            <TableColumn fx:id="city" prefWidth="150.39996337890625" text="Address City" />
+            <TableColumn fx:id="street" prefWidth="125.60003662109375" text="Address Street" />
+            <TableColumn fx:id="dept" prefWidth="97.60003662109375" text="Dept" />
+         </columns>
+      </TableView>
+      <Label fx:id="sal" layoutX="736.0" layoutY="80.0" prefHeight="20.0" prefWidth="122.0" text="Invalid Salary!" textFill="#730a0a" visible="false">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <AnchorPane layoutX="14.0" layoutY="15.0" prefHeight="685.0" prefWidth="258.0" styleClass="pack1" stylesheets="@ayham.css">
+         <children>
+            <JFXButton layoutX="14.0" layoutY="150.0" onAction="#home" prefHeight="41.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Home" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="250.0" onAction="#prodect" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Prodect" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <ImageView fitHeight="18.0" fitWidth="24.0" layoutX="88.0" layoutY="162.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/home-icon-white-11.jpg" />
+               </image>
+            </ImageView>
+            <Line endX="113.39999389648438" layoutX="129.0" layoutY="124.0" startX="-111.40000915527344" stroke="#4a554a" strokeWidth="2.0" />
+            <ImageView fitHeight="110.0" fitWidth="200.0" layoutX="28.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-01%20213805.png" />
+               </image>
+            </ImageView>
+            <JFXButton layoutX="15.0" layoutY="450.0" onAction="#logout" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Log Out" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="15.0" layoutY="400.0" onAction="#shak" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Shak" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="300.0" onAction="#paymnt" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Payments" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="350.0" onAction="#order" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Orders" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton buttonType="RAISED" layoutX="15.0" layoutY="200.0" onAction="#custamers" prefHeight="39.0" prefWidth="230.0" styleClass="buttonhome" stylesheets="@ayham.css" text="Custamer" textFill="#4a554a">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

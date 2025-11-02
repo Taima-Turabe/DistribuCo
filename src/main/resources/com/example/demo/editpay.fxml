@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import com.jfoenix.controls.JFXTextField?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane cacheShape="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="494.0" prefWidth="658.0" styleClass="pack2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.editpay">
+   <children>
+      <AnchorPane layoutX="-1.0" layoutY="-1.0" prefHeight="104.0" prefWidth="658.0" styleClass="empadd2" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="173.0" layoutY="28.0" prefHeight="47.0" prefWidth="262.0" text="Edit Employee Info" textFill="#465e2e">
+               <font>
+                  <Font name="Georgia Bold Italic" size="25.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="68.0" fitWidth="102.0" layoutX="425.0" layoutY="18.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-22%20064506.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <JFXButton fx:id="saveB" buttonType="RAISED" layoutX="194.0" layoutY="416.0" onAction="#saveEdit" prefHeight="39.0" prefWidth="126.0" styleClass="button2" stylesheets="@ayham.css" text="Save" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></JFXButton>
+      <JFXButton buttonType="RAISED" layoutX="353.0" layoutY="416.0" onAction="#cancel" prefHeight="39.0" prefWidth="126.0" styleClass="buttonhome" stylesheets="@ayham.css" text="Cancel" textFill="#486130">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </JFXButton>
+      <Label fx:id="am" layoutX="152.0" layoutY="246.0" prefHeight="19.0" prefWidth="86.0" text="Invalid Input!" textFill="#730a0a" visible="false">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font></Label>
+      <JFXTextField fx:id="searchid" focusColor="#4a554a" layoutX="225.0" layoutY="150.0" prefHeight="39.0" prefWidth="155.0" styleClass="empadd3" stylesheets="@ayham.css" />
+      <Label layoutX="94.0" layoutY="154.0" prefHeight="30.0" prefWidth="126.0" text="payment ID" textFill="#465e2e">
+         <font>
+            <Font name="Georgia Bold Italic" size="18.0" />
+         </font>
+      </Label>
+      <JFXButton buttonType="RAISED" layoutX="427.0" layoutY="150.0" onAction="#search" prefHeight="39.0" prefWidth="102.0" styleClass="search" stylesheets="@ayham.css" text="search" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </JFXButton>
+      <Label fx:id="id" layoutX="337.0" layoutY="119.0" prefHeight="19.0" prefWidth="80.0" text="Invalid ID !" textFill="#730a0a" visible="false">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </Label>
+      <Label fx:id="updateDone" layoutX="186.0" layoutY="386.0" prefHeight="30.0" prefWidth="332.0" stylesheets="@ayham.css" text="Information has been updated :&gt;" textAlignment="CENTER" textFill="#48320a" textOverrun="CLIP" visible="false">
+         <font>
+            <Font name="Georgia Bold" size="15.0" />
+         </font>
+         <effect>
+            <Glow level="0.38" />
+         </effect>
+      </Label>
+      <JFXTextField fx:id="amount" focusColor="#4a554a" layoutX="112.0" layoutY="254.0" prefHeight="30.0" prefWidth="192.0" styleClass="empadd" stylesheets="@ayham.css" />
+      <Label layoutX="113.0" layoutY="226.0" text="Amount $">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="113.0" layoutY="310.0" prefHeight="19.0" prefWidth="94.0" text="Customer ID">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <DatePicker fx:id="paydate" editable="false" layoutX="352.0" layoutY="255.0" prefHeight="30.0" prefWidth="192.0" styleClass="empadd" stylesheets="@ayham.css" />
+      <Label layoutX="352.0" layoutY="226.0" prefHeight="19.0" prefWidth="94.0" text="payment date">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="cid" focusColor="#4a554a" layoutX="113.0" layoutY="337.0" prefHeight="30.0" prefWidth="192.0" promptText="Select an Option" styleClass="empadd" stylesheets="@ayham.css" visibleRowCount="2" />
+      <Label layoutX="352.0" layoutY="310.0" prefHeight="19.0" prefWidth="94.0" text="Pay Method">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <JFXComboBox fx:id="payM" focusColor="#4a554a" layoutX="352.0" layoutY="337.0" prefHeight="30.0" prefWidth="192.0" promptText="Select an Option" styleClass="empadd" stylesheets="@ayham.css" visibleRowCount="2" />
+   </children>
+</AnchorPane>

@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="605.0" prefWidth="699.0" styleClass="pack2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.prodectemp">
+   <children>
+      <Line endX="405.0" layoutX="184.0" layoutY="122.0" startX="-93.5999755859375" stroke="#4a554a" />
+      <Label alignment="CENTER" layoutX="227.0" layoutY="50.0" prefHeight="40.0" prefWidth="227.0" text="Prodect" textFill="#4a554a">
+         <font>
+            <Font name="Georgia Bold Italic" size="28.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tabel" editable="true" layoutX="24.0" layoutY="152.0" prefHeight="388.0" prefWidth="651.0" tableMenuButtonVisible="true">
+         <columns>
+            <TableColumn fx:id="id" prefWidth="95.199951171875" text="ID" />
+            <TableColumn fx:id="name" prefWidth="119.20001220703125" text="Name" />
+            <TableColumn fx:id="amount" prefWidth="123.199951171875" text="Amount" />
+            <TableColumn fx:id="entrydate" prefWidth="104.79998779296875" text="EntryDate" />
+            <TableColumn fx:id="supplirname" prefWidth="115.199951171875" text="SupplirName" />
+            <TableColumn fx:id="werehouse" prefWidth="116.79998779296875" text="WereHouse" />
+            <TableColumn fx:id="sellingprice" prefWidth="107.2000732421875" text="SellingPrice" />
+            <TableColumn fx:id="section" prefWidth="75.0" text="Section" />
+         </columns>
+      </TableView>
+      <JFXButton buttonType="RAISED" layoutX="276.0" layoutY="550.0" onAction="#cancell" prefHeight="26.0" prefWidth="146.0" styleClass="button2" stylesheets="@ayham.css" text="Cancel" textFill="WHITE">
+         <font>
+            <Font size="14.0" />
+         </font></JFXButton>
+   </children>
+</AnchorPane>

@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXCheckBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="210.0" prefWidth="583.0" styleClass="empadd2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.filterorder">
+   <children>
+      <Label layoutX="123.0" layoutY="40.0" prefHeight="47.0" prefWidth="426.0" text=" Select filter fields" textFill="#465e2e">
+         <font>
+            <Font name="Georgia Bold Italic" size="25.0" />
+         </font>
+      </Label>
+      <ImageView fitHeight="68.0" fitWidth="102.0" layoutX="371.0" layoutY="30.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../login.image/Screenshot%202024-08-20%20132717.png" />
+         </image>
+      </ImageView>
+      <JFXButton fx:id="select" buttonType="RAISED" layoutX="435.0" layoutY="139.0" onAction="#select" prefHeight="39.0" prefWidth="102.0" styleClass="search" stylesheets="@ayham.css" text="Select" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font>
+      </JFXButton>
+      <JFXCheckBox fx:id="aa" layoutX="39.0" layoutY="145.0" prefHeight="27.0" prefWidth="112.0" text="IDEmployee">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXCheckBox>
+      <JFXCheckBox fx:id="bb" layoutX="157.0" layoutY="145.0" prefHeight="27.0" prefWidth="112.0" text="IDCustamer">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXCheckBox>
+      <JFXCheckBox fx:id="dd" layoutX="356.0" layoutY="145.0" prefHeight="27.0" prefWidth="64.0" text="Total">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXCheckBox>
+      <JFXCheckBox fx:id="cc" layoutX="280.0" layoutY="145.0" prefHeight="27.0" prefWidth="64.0" text="Date">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </JFXCheckBox>
+   </children>
+</AnchorPane>
