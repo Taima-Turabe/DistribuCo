@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane cacheShape="false" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="332.0" prefWidth="517.0" styleClass="pack2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.addshak">
+   <children>
+      <AnchorPane layoutX="-1.0" layoutY="-1.0" prefHeight="104.0" prefWidth="517.0" styleClass="empadd2" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="156.0" layoutY="28.0" prefHeight="47.0" prefWidth="262.0" text="Add shak" textFill="#465e2e">
+               <font>
+                  <Font name="Georgia Bold Italic" size="25.0" />
+               </font>
+            </Label>
+            <ImageView fitHeight="60.0" fitWidth="65.0" layoutX="299.0" layoutY="22.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/476844.png" />
+               </image>
+            </ImageView>
+         </children>
+      </AnchorPane>
+      <JFXButton fx:id="add" buttonType="RAISED" layoutX="202.0" layoutY="241.0" onAction="#add" prefHeight="39.0" prefWidth="126.0" styleClass="button2" stylesheets="@ayham.css" text="Save" textFill="WHITE">
+         <font>
+            <Font name="System Bold" size="14.0" />
+         </font></JFXButton>
+      <DatePicker fx:id="shakdate" editable="false" layoutX="282.0" layoutY="168.0" prefHeight="30.0" prefWidth="162.0" styleClass="empadd" stylesheets="@ayham.css" />
+      <Label layoutX="282.0" layoutY="139.0" prefHeight="19.0" prefWidth="94.0" text="shak date">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="bnk" layoutX="149.0" layoutY="150.0" prefHeight="19.0" prefWidth="81.0" text="select one!" textFill="#730a0a" visible="false">
+         <font>
+            <Font name="System Bold" size="12.5" />
+         </font></Label>
+      <JFXComboBox fx:id="bank" focusColor="#4a554a" layoutX="89.0" layoutY="168.0" prefHeight="30.0" prefWidth="162.0" promptText="Select an Option" styleClass="empadd" stylesheets="@ayham.css" visibleRowCount="2" />
+      <Label layoutX="88.0" layoutY="141.0" text="Bank">
+         <font>
+            <Font name="System Bold" size="13.0" />
+         </font>
+      </Label>
+      <Label fx:id="dat" layoutX="355.0" layoutY="150.0" prefHeight="19.0" prefWidth="81.0" text="select one!" textFill="#730a0a" visible="false">
+         <font>
+            <Font name="System Bold" size="12.5" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

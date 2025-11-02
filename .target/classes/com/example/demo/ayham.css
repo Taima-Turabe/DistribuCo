@@ -1,0 +1,204 @@
+ss.pack{
+    -fx-background-color:#748cF1;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+
+
+
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+}
+.pack {
+    -fx-background-color: #c57228;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 15px;
+    -fx-background-radius: 15px;
+    -fx-border-style: solid;
+    -fx-border-color: #c57228;
+    -fx-effect: dropshadow(gaussian, #b2ba99, 9,.2, 4, 4);
+    /*
+    -fx-background-color: #e8ebc0;
+    -fx-border-color: #4a554a;
+    // -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 10px;
+    -fx-background-radius: 10px;
+    -fx-border-style: solid;*/
+}
+.pack1 {
+    -fx-background-color: #BBC3A1;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 25px;
+}
+.pack1L {
+    -fx-background-color: rgba(78, 89, 78, 0.6);
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 25px;
+}
+.pack2 {
+    -fx-background-color: #fafaeb;
+    -fx-border-width: 4px 4px 4px 4px;
+    -fx-border-style: solid;
+    -fx-border-color: #b2ba99;
+}
+
+
+.home{
+    -fx-background-color:#2d116d;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color:#2d116d ;
+}
+.home2{
+    -fx-background-color:#748cF1;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color:#748cF1;
+}
+.pane1{
+    -fx-background-color:#748cF1;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color:#748cF1;
+}
+.pane2{
+    -fx-background-color: #ffa397;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #ffa397;
+}
+.pro{
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+}
+.txtF {
+    -fx-text-fill: #000000;
+    -fx-padding: 0 18px 0 40px;
+    -fx-background-insets: 0 0 -3 0;
+    -fx-background-color: rgba(78, 89, 78, 0.8);
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 25px;
+    -fx-prompt-text-fill: #b4ced7; /* Change the color of the PromptText */
+    -fx-font-size: 14px; /* Adjust the font size */
+    -fx-font-family: "Arial"; /* Set the font family */
+    -fx-font-style: italic;
+    -fx-highlight-fill: transparent;
+    -fx-highlight-text-fill: -fx-text-fill;
+}
+
+.buttonhome {
+    -fx-background-color: #e8ebc0;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #b2ba99;
+}
+.buttonhome:hover{
+    -fx-background-color : #BBC3A1; /* اللون عند التمرير فوق الزر */
+    -fx-cursor: hand;
+}
+.button1 {
+    -fx-background-color: #4a554a;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #4a554a;
+}
+.button1:hover{
+    -fx-background-color : #BBC3A1; /* اللون عند التمرير فوق الزر */
+    -fx-cursor: hand;
+}
+.button2 {
+    -fx-background-color: #c57228;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #c57228;
+    -fx-effect: dropshadow(gaussian, #b2ba99, 8,.1, 4, 4);
+   
+}
+.but-ser {
+    -fx-background-color: #2c2c2c;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 10px;
+    -fx-border-style: solid;
+    -fx-border-color: black;
+}
+.button-pay {
+    -fx-background-color: #ea9f28;
+}
+.second {
+    -fx-background-color: #e8ebc0;
+    -fx-border-style: solid;
+    -fx-border-color: #b2ba99;
+}
+.Error {
+   // -fx-border-width: 2px 2px 2px 2px;
+   // -fx-border-color: #730a0a;
+   // -fx-border-radius: 2px;
+}
+#EyeBut:focused, #EyeBut:pressed {
+    -fx-effect: none;
+}
+
+.empadd {
+    -fx-text-fill: #000000;
+    -fx-padding: 0 3px 0 3px;
+    -fx-border-color: #4a554a;
+    -fx-border-insets: 0 0 -4 0;
+    -fx-border-width: 1px 1px 1px 1px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-prompt-text-fill: #4a554a; /* Change the color of the PromptText */
+    -fx-font-size: 14px; /* Adjust the font size */
+    -fx-font-family: "Arial"; /* Set the font family */
+    -fx-font-style: italic;
+}
+.empadd2 {
+    -fx-background-color: #e8ebc0;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-style: solid;
+    -fx-border-color: #b2ba99;
+}
+.empadd3 {
+    -fx-text-fill: #000000;
+    -fx-padding: 0 3px 0 3px;
+    -fx-border-color: #c57228;
+    -fx-border-insets: 0 0 -4 0;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 5px;
+    -fx-border-radius: 5px;
+    -fx-prompt-text-fill: #4a554a; /* Change the color of the PromptText */
+    -fx-font-size: 14px; /* Adjust the font size */
+    -fx-font-family: "Arial"; /* Set the font family */
+    -fx-font-style: italic;
+}
+.search {
+    -fx-background-color: #606b12;
+    -fx-border-width: 2px 2px 2px 2px;
+    // -fx-border-radius: 5px;
+    -fx-background-radius: 11px;
+    // -fx-border-style: solid;
+    // -fx-border-color: #c57228;
+    -fx-effect: dropshadow(gaussian, #b2ba99, 8,.1, 4, 4);
+}
+.loginButton{
+    -fx-background-color: #364832;
+    -fx-background-radius: 100;
+}
+.loginButton:hover {
+    -fx-background-color : #b4daa5; /* اللون عند التمرير فوق الزر */
+    -fx-cursor: hand; /* يغير شكل الماوس إلى يد */
+}

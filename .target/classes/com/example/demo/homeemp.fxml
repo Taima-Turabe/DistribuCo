@@ -1,0 +1,217 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import com.jfoenix.controls.JFXButton?>
+<?import com.jfoenix.controls.JFXMasonryPane?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.Pane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.RadialGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Circle?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.TextFlow?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="720.0" prefWidth="1200.0" styleClass="pack2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.homeemp">
+   <children>
+      <AnchorPane layoutX="15.2" layoutY="15.0" prefHeight="685.0" prefWidth="258.0" styleClass="pack1" stylesheets="@ayham.css" AnchorPane.bottomAnchor="20.0" AnchorPane.leftAnchor="15.0" AnchorPane.topAnchor="15.0">
+         <children>
+            <JFXButton buttonType="RAISED" layoutX="14.0" layoutY="150.0" onAction="#home" prefHeight="41.0" prefWidth="230.0" styleClass="buttonhome" stylesheets="@ayham.css" text="Home" textFill="#4a554a">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="250.0" onAction="#prodect" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Prodect" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <ImageView fitHeight="18.0" fitWidth="24.0" layoutX="88.0" layoutY="162.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/home-icon-white-11.jpg" />
+               </image>
+            </ImageView>
+            <Line endX="113.39999389648438" layoutX="129.0" layoutY="124.0" startX="-111.40000915527344" stroke="#4a554a" strokeWidth="2.0" />
+            <ImageView fitHeight="110.0" fitWidth="200.0" layoutX="28.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-01%20213805.png" />
+               </image>
+            </ImageView>
+            <JFXButton layoutX="15.0" layoutY="450.0" onAction="#logout" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Log Out" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="15.0" layoutY="400.0" onAction="#shak" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Shak" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="300.0" onAction="#paymnt" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Payments" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="14.0" layoutY="350.0" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Orders" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+            <JFXButton layoutX="15.0" layoutY="200.0" onAction="#custamers" prefHeight="39.0" prefWidth="230.0" styleClass="button1" stylesheets="@ayham.css" text="Custamer" textFill="WHITE">
+               <font>
+                  <Font name="Century Gothic Bold" size="14.0" />
+               </font>
+            </JFXButton>
+         </children>
+      </AnchorPane>
+      <Label fx:id="name" layoutX="340.0" layoutY="58.0" prefHeight="54.0" prefWidth="774.0" text="Hello, Taima !" textFill="#4a554a">
+         <font>
+            <Font name="Georgia Bold" size="25.0" />
+         </font>
+      </Label>
+      <Pane layoutX="340.0" layoutY="164.0" prefHeight="102.0" prefWidth="209.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="19.0" layoutY="15.0" prefHeight="25.0" prefWidth="152.0" text="Recent Orders" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="order" layoutX="27.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+            <ImageView fitHeight="80.0" fitWidth="65.0" layoutX="139.0" layoutY="27.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-10%20150500.png" />
+               </image>
+            </ImageView>
+         </children>
+      </Pane>
+      <Pane layoutX="594.0" layoutY="164.0" prefHeight="102.0" prefWidth="210.0" styleClass="pack" stylesheets="@ayham.css">
+         <children>
+            <Label layoutX="26.0" layoutY="14.0" prefHeight="25.0" prefWidth="101.0" text="Customer" textFill="WHITE">
+               <font>
+                  <Font name="Arial Unicode MS" size="18.0" />
+               </font>
+            </Label>
+            <Label fx:id="custamer" layoutX="26.0" layoutY="55.0" prefHeight="25.0" prefWidth="85.0" text="512">
+               <font>
+                  <Font name="Arial Unicode MS" size="24.0" />
+               </font>
+               <textFill>
+                  <RadialGradient centerX="0.5" centerY="0.5" radius="0.5">
+                     <stops>
+                        <Stop>
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                        <Stop offset="1.0">
+                           <color>
+                              <Color red="1.0" green="1.0" blue="1.0" />
+                           </color>
+                        </Stop>
+                     </stops>
+                  </RadialGradient>
+               </textFill>
+            </Label>
+            <ImageView fitHeight="48.0" fitWidth="69.0" layoutX="127.0" layoutY="28.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../../../login.image/Screenshot%202024-08-10%20144256.png" />
+               </image>
+            </ImageView>
+            <Circle fill="#ffffff00" layoutX="159.0" layoutY="51.0" radius="24.0" stroke="#bdd4bd" strokeType="INSIDE" strokeWidth="2.0" />
+         </children>
+      </Pane>
+      <JFXMasonryPane layoutX="887.0" layoutY="381.0" />
+      <ImageView fitHeight="372.0" fitWidth="705.0" layoutX="332.0" layoutY="302.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../login.image/d9da93fbe01f662a16670c3a5a5333bb.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="162.0" fitWidth="122.0" layoutX="454.0" layoutY="302.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../login.image/d456187de6e927b58e0293d032486070.png" />
+         </image>
+      </ImageView>
+      <ImageView fitHeight="208.0" fitWidth="211.0" layoutX="1017.0" layoutY="-5.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../../../login.image/5263411a306a103c974d3d0effd4da23.png" />
+         </image>
+      </ImageView>
+      <TextFlow layoutX="863.0" layoutY="164.0" prefHeight="126.0" prefWidth="298.0" stylesheets="@ayham.css">
+         <children>
+            <Label text=" Reminder 😉                                                                " textFill="#3b3611">
+               <font>
+                  <Font name="Book Antiqua Bold Italic" size="20.0" />
+               </font>
+            </Label>
+            <Label text="  Start your day with focus." textFill="#4e441f">
+               <font>
+                  <Font name="Book Antiqua Bold Italic" size="20.0" />
+               </font>
+            </Label>
+            <Label layoutX="10.0" layoutY="29.0" text="  Every small step you take today " textFill="#4e441f">
+               <font>
+                  <Font name="Book Antiqua Bold Italic" size="20.0" />
+               </font>
+            </Label>
+            <Label text="  brings us closer to our goals!" textFill="#4e441f">
+               <font>
+                  <Font name="Book Antiqua Bold Italic" size="20.0" />
+               </font>
+            </Label>
+         </children>
+      </TextFlow>
+      <Label layoutX="661.0" layoutY="379.0" prefHeight="42.0" prefWidth="482.0" text="At DistribuCo Furniture, " textFill="#004248">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="26.0" />
+         </font>
+      </Label>
+      <Label layoutX="661.0" layoutY="404.0" prefHeight="42.0" prefWidth="482.0" text="quality isn't just a promise " textFill="#004248">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="26.0" />
+         </font>
+      </Label>
+      <Label layoutX="670.0" layoutY="477.0" prefHeight="18.0" prefWidth="522.0" text=" Every piece is crafted with precision and care to bring comfort and elegance " textFill="#434343">
+         <font>
+            <Font name="Andalus" size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="696.0" layoutY="496.0" prefHeight="18.0" prefWidth="472.0" text="to your space ensuring that each product not only meets but exceeds your " textFill="#434343">
+         <font>
+            <Font name="Andalus" size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="672.0" layoutY="513.0" text="expectations for durability and style" textFill="#434343">
+         <font>
+            <Font name="Andalus" size="13.0" />
+         </font>
+      </Label>
+      <Label layoutX="661.0" layoutY="431.0" prefHeight="42.0" prefWidth="482.0" text="it's our tradition" textFill="#004248">
+         <font>
+            <Font name="Berlin Sans FB Demi Bold" size="26.0" />
+         </font>
+      </Label>
+   </children>
+</AnchorPane>

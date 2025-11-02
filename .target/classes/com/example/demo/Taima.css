@@ -1,0 +1,97 @@
+.pack{
+    -fx-background-color:#ad967f;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+}
+.pack1 {
+    -fx-background-color: #BBC3A1;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 25px;
+}
+.pack1L {
+    -fx-background-color: rgba(78, 89, 78, 0.6);
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-background-radius: 25px;
+}
+.pack2 {
+    -fx-background-color: #fafaeb;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-bar-width: 555px;
+}
+
+.pane2{
+    -fx-background-color: #ffa397;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color: #ffa397;
+}
+.pro{
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+}
+.button1{
+    -fx-background-color:#4a554a;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color:#4a554a ;
+
+}
+.buttonhome{
+    -fx-background-color:#b2ba99;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 20px;
+    -fx-border-style: solid;
+    -fx-border-color:#b2ba99;
+
+}
+.buttonhome:hover{
+    -fx-text-fill: black;
+}
+.chart-bar {
+    -fx-bar-fill: #ea9f28;
+    -fx-background-radius: 0; /* لتحديد زوايا مستديرة للأعمدة */
+    -fx-padding: 3;
+    -fx-bar-width: 5;
+}
+.chart-bar {
+    -fx-bar-fill: #ea9f28;
+    -fx-background-radius: 0; /* لتحديد زوايا مستديرة للأعمدة */
+    -fx-padding: 3;
+    -fx-bar-width: 5;
+}
+.chart {
+    -fx-background-color: #fafaeb; /* لون الخلفية */
+    -fx-padding: 10; /* إضافة بعض الحواف */
+}
+.chart-plot-background {
+    -fx-background-color: #BBC3A1; /* لون الخلفية لمنطقة الرسم البياني */
+}
+.default-color0.chart-bar {
+    -fx-bar-fill: #aff3ec/* لون السلسلة الأولى */
+}
+
+.default-color1.chart-bar {
+    -fx-bar-fill: #f3cf4f /* لون السلسلة الثانية */
+}
+.button-pay{
+    -fx-background-color:#ea9f28;
+}
+.but-ser {
+    -fx-background-color: #2c2c2c;
+    -fx-border-width: 2px 2px 2px 2px;
+    -fx-border-radius: 20px;
+    -fx-background-radius: 10px;
+    -fx-border-style: solid;
+    -fx-border-color: black;
+}
+
+
+

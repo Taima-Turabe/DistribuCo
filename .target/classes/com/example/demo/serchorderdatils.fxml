@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="605.0" prefWidth="603.0" styleClass="pack2" stylesheets="@ayham.css" xmlns="http://javafx.com/javafx/22" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.demo.orderDetails">
+   <children>
+      <Line endX="405.0" layoutX="145.0" layoutY="142.0" startX="-93.5999755859375" stroke="#4a554a" />
+      <Label alignment="CENTER" layoutX="187.0" layoutY="55.0" prefHeight="40.0" prefWidth="227.0" text="Order Datils" textFill="#4a554a">
+         <font>
+            <Font name="Georgia Bold Italic" size="28.0" />
+         </font>
+      </Label>
+      <TableView fx:id="tabel" editable="true" layoutX="96.0" layoutY="162.0" prefHeight="388.0" prefWidth="410.0" tableMenuButtonVisible="true">
+         <columns>
+            <TableColumn fx:id="nameprodect" prefWidth="119.20001220703125" text="Name Prodect" />
+            <TableColumn fx:id="price" prefWidth="144.79998779296875" text="Amount" />
+            <TableColumn fx:id="amount" prefWidth="112.800048828125" text="Price" />
+         </columns>
+      </TableView>
+   </children>
+</AnchorPane>
